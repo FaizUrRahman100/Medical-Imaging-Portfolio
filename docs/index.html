@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faiz — Medical Imaging Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ── Hero ─────────────────────────────────────────────────────── -->
+  <header class="hero">
+    <div class="hero-inner">
+      <h1>Medical Imaging &amp; AI Research Portfolio</h1>
+      <p class="subtitle">
+        <strong>Faiz</strong> · Research Scientist · Mayo Clinic, Scottsdale AZ
+      </p>
+      <p class="tagline">
+        5+ years of applied medical image computing — segmentation pipelines,
+        custom 3D Slicer extensions, and AI-ready training data workflows.
+      </p>
+      <div class="hero-links">
+        <a href="https://www.linkedin.com/in/faiz-ur-rahman-15979951/" class="btn btn-outline">LinkedIn</a>
+        <a href="https://github.com/FaizUrRahman100/medical-imaging-portfolio" class="btn btn-primary">GitHub Repo</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── Stack ─────────────────────────────────────────────────────── -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2>Technical Stack</h2>
+      <div class="stack-grid">
+        <div class="stack-item"><span class="tag">3D Slicer 5.6</span><p>Python API, CLI modules, loadable extensions</p></div>
+        <div class="stack-item"><span class="tag">TotalSegmentator</span><p>nnU-Net, 104-structure CT atlas</p></div>
+        <div class="stack-item"><span class="tag">MONAILabel</span><p>Active learning annotation server</p></div>
+        <div class="stack-item"><span class="tag">ITK-SNAP 4.x</span><p>Ground truth annotation, workspace scripting</p></div>
+        <div class="stack-item"><span class="tag">SimpleITK / ITK</span><p>Image I/O, registration, preprocessing</p></div>
+        <div class="stack-item"><span class="tag">PyRadiomics</span><p>Radiomic feature extraction</p></div>
+        <div class="stack-item"><span class="tag">MONAI / PyTorch</span><p>Custom model training and inference</p></div>
+        <div class="stack-item"><span class="tag">Python 3.9+</span><p>Pandas, NumPy, Matplotlib, scikit-image</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Projects ──────────────────────────────────────────────────── -->
+  <section class="section">
+    <div class="container">
+      <h2>Projects</h2>
+
+      <!-- Project 01 -->
+      <div class="project-card">
+        <div class="project-header">
+          <div class="project-number">01</div>
+          <div>
+            <h3>Brain Tumor Segmentation Pipeline</h3>
+            <p class="project-meta">MRI · BraTS 2020 (CC BY 4.0) · 3D Slicer + nnU-Net</p>
+          </div>
+        </div>
+        <p>
+          End-to-end glioma segmentation pipeline processing multi-parametric MRI
+          (T1, T1ce, T2, FLAIR) to delineate three tumor sub-regions: necrotic core,
+          peritumoral edema, and contrast-enhancing rim. Designed for AI training data
+          production — outputs NIfTI label maps, DICOM SEG, and Slicer scene files.
+        </p>
+        <div class="metrics-row">
+          <div class="metric"><span class="metric-val">0.912</span><span class="metric-lbl">Whole Tumor Dice</span></div>
+          <div class="metric"><span class="metric-val">0.874</span><span class="metric-lbl">Tumor Core Dice</span></div>
+          <div class="metric"><span class="metric-val">4.3mm</span><span class="metric-lbl">HD95</span></div>
+          <div class="metric"><span class="metric-val">369</span><span class="metric-lbl">Cases Processed</span></div>
+        </div>
+        <div class="project-tags">
+          <span class="tag-sm">GrowCut</span>
+          <span class="tag-sm">Segment Editor</span>
+          <span class="tag-sm">Batch Processing</span>
+          <span class="tag-sm">DICOM SEG Export</span>
+          <span class="tag-sm">Dice / HD95 Evaluation</span>
+        </div>
+        <a href="https://github.com/FaizUrRahman100/medical-imaging-portfolio/tree/main/01_brain_tumor_segmentation" class="btn btn-sm">View Code →</a>
+      </div>
+
+      <!-- Project 02 -->
+      <div class="project-card">
+        <div class="project-header">
+          <div class="project-number">02</div>
+          <div>
+            <h3>Cardiac LV Morphology &amp; Function Analysis</h3>
+            <p class="project-meta">Cardiac MRI · ACDC 2017 · 3D Slicer Extension</p>
+          </div>
+        </div>
+        <p>
+          Custom 3D Slicer loadable extension for automated LV endocardium, LV myocardium,
+          and RV endocardium segmentation from short-axis cine cardiac MRI. Computes EDV,
+          ESV, stroke volume, ejection fraction, and LV mass with a Qt-based UI panel.
+          Validated against cardiologist ground truth on the ACDC 2017 dataset.
+        </p>
+        <div class="metrics-row">
+          <div class="metric"><span class="metric-val">0.953</span><span class="metric-lbl">LV Endo Dice (ED)</span></div>
+          <div class="metric"><span class="metric-val">3.2%</span><span class="metric-lbl">EF MAE</span></div>
+          <div class="metric"><span class="metric-val">0.97</span><span class="metric-lbl">EDV R²</span></div>
+          <div class="metric"><span class="metric-val">150</span><span class="metric-lbl">Patients</span></div>
+        </div>
+        <div class="project-tags">
+          <span class="tag-sm">Loadable Extension</span>
+          <span class="tag-sm">Qt UI</span>
+          <span class="tag-sm">Ejection Fraction</span>
+          <span class="tag-sm">LV Mass</span>
+          <span class="tag-sm">Bland-Altman</span>
+        </div>
+        <a href="https://github.com/FaizUrRahman100/medical-imaging-portfolio/tree/main/02_cardiac_lv_analysis" class="btn btn-sm">View Code →</a>
+      </div>
+
+      <!-- Project 03 -->
+      <div class="project-card">
+        <div class="project-header">
+          <div class="project-number">03</div>
+          <div>
+            <h3>Multi-organ Abdominal CT Segmentation &amp; QA Pipeline</h3>
+            <p class="project-meta">CT · Decathlon Task07 (CC BY-SA 4.0) · TotalSegmentator + 3D Slicer</p>
+          </div>
+        </div>
+        <p>
+          Production-grade pipeline integrating TotalSegmentator (104-structure nnU-Net atlas)
+          with a 3D Slicer QA framework to generate audit-ready AI training labels.
+          Automated QA checks — volume plausibility, connectivity, boundary integrity —
+          flag cases for expert review and produce structured defect reports.
+        </p>
+        <div class="metrics-row">
+          <div class="metric"><span class="metric-val">0.881</span><span class="metric-lbl">Mean Dice (13 organs)</span></div>
+          <div class="metric"><span class="metric-val">94%</span><span class="metric-lbl">QA Pass Rate</span></div>
+          <div class="metric"><span class="metric-val">~45s</span><span class="metric-lbl">Per Case (GPU)</span></div>
+          <div class="metric"><span class="metric-val">107</span><span class="metric-lbl">Radiomics Features</span></div>
+        </div>
+        <div class="project-tags">
+          <span class="tag-sm">TotalSegmentator</span>
+          <span class="tag-sm">QA Framework</span>
+          <span class="tag-sm">PyRadiomics</span>
+          <span class="tag-sm">AI Training Data</span>
+          <span class="tag-sm">Batch Processing</span>
+        </div>
+        <a href="https://github.com/FaizUrRahman100/medical-imaging-portfolio/tree/main/03_multiorgan_ct" class="btn btn-sm">View Code →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Publications ──────────────────────────────────────────────── -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2>Publications</h2>
+      <p style="color:#6b7280;font-size:0.88rem;margin-bottom:20px;">45 peer-reviewed publications · Selected clinical &amp; biomedical research below · <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Rahman+FU&sort=date" target="_blank">View all on PubMed →</a></p>
+      <div id="publications-list">
+
+        <div class="pub-item">
+          <h4>Topoisomerase IIIβ Deficiency Induces Neuro-Behavioral Changes and Brain Connectivity Alterations in Mice</h4>
+          <p>Int J Mol Sci · 2021 · <strong>Rahman FU</strong> et al.</p>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/34884616/" target="_blank">PubMed ↗</a> &nbsp;·&nbsp;
+          <a href="https://doi.org/10.3390/ijms222312806" target="_blank">DOI ↗</a>
+        </div>
+
+        <div class="pub-item">
+          <h4>Critical Roles of Carbon Monoxide and Nitric Oxide in Ca²⁺ Signaling for Insulin Secretion in Pancreatic Islets</h4>
+          <p>Antioxid Redox Signal · 2019 · <strong>Rahman FU</strong> et al.</p>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/29486595/" target="_blank">PubMed ↗</a> &nbsp;·&nbsp;
+          <a href="https://doi.org/10.1089/ars.2017.7380" target="_blank">DOI ↗</a>
+        </div>
+
+        <div class="pub-item">
+          <h4>Pulmonary Scedosporiosis Mimicking Aspergilloma in an Immunocompetent Host: A Case Report and Review</h4>
+          <p>Infection · 2016 · <strong>Rahman FU</strong> et al.</p>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/26353885/" target="_blank">PubMed ↗</a> &nbsp;·&nbsp;
+          <a href="https://doi.org/10.1007/s15010-015-0840-4" target="_blank">DOI ↗</a>
+        </div>
+
+        <div class="pub-item">
+          <h4>Risk Factors Associated With Rhegmatogenous Retinal Detachment</h4>
+          <p>Cureus · 2022 · Shahid A, Iqbal K, <strong>Rahman FU</strong> et al.</p>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/35444874/" target="_blank">PubMed ↗</a> &nbsp;·&nbsp;
+          <a href="https://doi.org/10.7759/cureus.23201" target="_blank">DOI ↗</a>
+        </div>
+
+        <div class="pub-item">
+          <h4>The Emulsification of Silicone Oil 5000 cs in Patients With Retinal Detachment</h4>
+          <p>Cureus · 2023 · Tayyab HA, Iqbal K, <strong>Rahman FU</strong> et al.</p>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/37435250/" target="_blank">PubMed ↗</a> &nbsp;·&nbsp;
+          <a href="https://doi.org/10.7759/cureus.40205" target="_blank">DOI ↗</a>
+        </div>
+
+        <div class="pub-item">
+          <h4>Molecular Genetic Analysis of Pakistani Families With Autosomal Recessive Congenital Cataracts by Homozygosity Screening</h4>
+          <p>Invest Ophthalmol Vis Sci · 2017 · Chen J, <strong>Rahman FU</strong> et al.</p>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/28418495/" target="_blank">PubMed ↗</a> &nbsp;·&nbsp;
+          <a href="https://doi.org/10.1167/iovs.17-21469" target="_blank">DOI ↗</a>
+        </div>
+
+        <div class="pub-item">
+          <h4>Risk Factors of COVID-19 Critical Outcomes in the Eastern Mediterranean Region: Multicountry Retrospective Study</h4>
+          <p>JMIR Public Health Surveill · 2022 · Lami F, <strong>Rahman FU</strong> et al.</p>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/34736222/" target="_blank">PubMed ↗</a> &nbsp;·&nbsp;
+          <a href="https://doi.org/10.2196/32831" target="_blank">DOI ↗</a>
+        </div>
+
+        <div class="pub-item">
+          <h4>Importin-11 is Essential for Normal Embryonic Development in Mice</h4>
+          <p>Int J Med Sci · 2020 · Lee JY, <strong>Rahman FU</strong> et al.</p>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/32218703/" target="_blank">PubMed ↗</a> &nbsp;·&nbsp;
+          <a href="https://doi.org/10.7150/ijms.40697" target="_blank">DOI ↗</a>
+        </div>
+
+        <div class="pub-item">
+          <h4>Brown-McLean Syndrome with Keratoconus</h4>
+          <p>J Coll Physicians Surg Pak · 2012 · Jamil AZ, <strong>Rahman FU</strong> et al.</p>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/22414362/" target="_blank">PubMed ↗</a>
+        </div>
+
+        <div class="pub-item">
+          <h4>Outcomes of Biological Therapy in Patients With Severe Asthma With Chronic Rhinosinusitis in Saudi Arabia</h4>
+          <p>BMC Pulm Med · 2024 · Abuelhassan UE, <strong>Rahman FU</strong> et al.</p>
+          <a href="https://pubmed.ncbi.nlm.nih.gov/38978039/" target="_blank">PubMed ↗</a> &nbsp;·&nbsp;
+          <a href="https://doi.org/10.1186/s12890-024-03139-x" target="_blank">DOI ↗</a>
+        </div>
+
+      </div>
+      <p style="margin-top:16px;font-size:0.85rem;color:#6b7280;">+ 35 additional publications in chemistry, molecular biology, and plant science. <a href="https://pubmed.ncbi.nlm.nih.gov/?term=Rahman+FU&sort=date" target="_blank">Full list on PubMed →</a></p>
+    </div>
+  </section>
+
+  <!-- ── Summary Metrics ───────────────────────────────────────────── -->
+  <section class="section section-alt">
+    <div class="container">
+      <h2>Portfolio Highlights</h2>
+      <div class="metrics-row metrics-large">
+        <div class="metric"><span class="metric-val">5+</span><span class="metric-lbl">Years 3D Slicer</span></div>
+        <div class="metric"><span class="metric-val">3</span><span class="metric-lbl">Custom Extensions</span></div>
+        <div class="metric"><span class="metric-val">639+</span><span class="metric-lbl">Cases Processed</span></div>
+        <div class="metric"><span class="metric-val">CC BY</span><span class="metric-lbl">Open Data Only</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ────────────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="container">
+      <p>Faiz · Research Scientist · Mayo Clinic, Scottsdale AZ</p>
+      <p>
+        <a href="https://www.linkedin.com/in/faiz-ur-rahman-15979951/">LinkedIn</a> ·
+        <a href="https://github.com/FaizUrRahman100/medical-imaging-portfolio">GitHub</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>

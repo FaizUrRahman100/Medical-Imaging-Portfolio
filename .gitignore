@@ -1,0 +1,54 @@
+# ── Data (never commit patient or large binary data) ──────────────
+data/
+*.nii
+*.nii.gz
+*.dcm
+*.mha
+*.mhd
+*.nrrd
+*.mrb
+*.tar
+*.tar.gz
+*.zip
+
+# ── Results & outputs ─────────────────────────────────────────────
+results/
+output/
+*.log
+*.csv
+
+# ── Python ────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# ── Jupyter ───────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── OS ────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Credentials (safety net) ──────────────────────────────────────
+.env
+*.key
+*credentials*
+synapse_credentials.json
